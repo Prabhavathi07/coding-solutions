@@ -81,7 +81,7 @@ Every subject has at least $35$ marks, but the total is $105$, which is less tha
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T13:22:28.357Z  
+**Submitted:** 2026-12-03T13:22:39.827Z  
 
 ```java
 import java.util.*;
