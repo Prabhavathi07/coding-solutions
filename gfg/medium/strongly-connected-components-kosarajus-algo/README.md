@@ -29,7 +29,7 @@ Explanation: All of the nodes are connected to each other. So, there's only one 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T09:27:42.819Z  
+**Submitted:** 2026-12-05T09:31:03.881Z  
 
 ```java
 class Solution {
