@@ -36,7 +36,7 @@ Minimum-weighted cycle is  1 -> 3 -> 4 -> 1 with a total weight of 5(1 + 2 + 2).
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T17:24:27.528Z  
+**Submitted:** 2026-12-09T17:26:02.795Z  
 
 ```java
 class Solution {
