@@ -98,7 +98,7 @@ The cost of buying $1$ kg each of apple and orange is $5000+6000 = 11000$. Since
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T07:29:08.719Z  
+**Submitted:** 2026-12-09T07:29:24.037Z  
 
 ```java
 import java.util.*;
