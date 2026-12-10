@@ -57,7 +57,7 @@ Out of $4456$ users, $342$ do not want to receive reminders. Hence MoEngage need
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T09:47:50.087Z  
+**Submitted:** 2026-12-10T09:48:03.869Z  
 
 ```java
 import java.util.*;
